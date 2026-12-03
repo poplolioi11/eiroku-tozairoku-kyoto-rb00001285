@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《永祿投劑錄》影像轉錄初錄",
+  "title": "永祿投劑錄(京都大學 RB00001285,寫本)轉錄 / Eiroku tōsairoku [Records of Historical Prescriptions]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,19 +13,40 @@
     }
   ],
   "keywords": [
-    "永祿投劑錄",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
-    "方劑史",
-    "投藥記錄",
-    "曲直瀨醫學",
-    "history of Japanese medicine",
-    "historical prescriptions",
-    "medical manuscripts"
+    "History of Japanese Medicine",
+    "歷史方藥",
+    "Historical Prescriptions",
+    "醫學筆記",
+    "Medical Notebooks",
+    "永祿投劑錄",
+    "Eiroku tōsairoku",
+    "RB00001285",
+    "Medical manuscripts",
+    "醫學寫本",
+    "History of pharmacy",
+    "藥學史",
+    "Medical prescriptions",
+    "醫方",
+    "Japanese kana",
+    "日文假名",
+    "藥學",
+    "Pharmacy",
+    "處方",
+    "Prescriptions",
+    "日本醫學",
+    "Japanese medicine"
   ],
   "url": "https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24633133",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24633132",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }

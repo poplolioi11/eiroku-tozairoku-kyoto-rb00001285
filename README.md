@@ -1,4 +1,4 @@
-# 《永祿投劑錄》影像轉錄初錄
+# 永祿投劑錄(京都大學 RB00001285,寫本)轉錄 / Eiroku tōsairoku [Records of Historical Prescriptions]: Transcription
 
 **v0.1.0 影像初錄・獨立校讀與人工校對待進行**
 
@@ -34,3 +34,15 @@ A Japanese medical manuscript documenting prescriptions and modifications, with 
 ## 底本訂正
 
 歡迎透過 Issues 提供館方影格、文字單位識別與可核對的原圖依據。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 58 幅的 AI 影像初錄，逐幅獨立覆核待完成。
+
+引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24633133)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24633132)。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
