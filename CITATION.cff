@@ -1,52 +1,56 @@
 {
-  "cff-version": "1.2.0",
-  "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
-  "type": "dataset",
-  "title": "永祿投劑錄(京都大學 RB00001285,寫本)轉錄 / Eiroku tōsairoku [Records of Historical Prescriptions]: Transcription",
-  "version": "0.1.0",
+  "abstract": "Eiroku tōsairoku [Records of Historical Prescriptions] is held by the Fujikawa Collection of Kyoto University Library (RB00001285). This Japanese medical manuscript records historical cases and prescriptions. Its surviving enclosures and marginal notes support study of how clinical and medicinal knowledge circulated in manuscript form. This AI-assisted edition covers all 63 source images with 1346 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
-      "given-names": "Chen-Yu",
       "family-names": "Chu",
+      "given-names": "Chen-Yu",
       "orcid": "https://orcid.org/0009-0003-9738-6914",
       "website": "https://github.com/poplolioi11"
     }
   ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812207",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
     "歷史方藥",
-    "Historical Prescriptions",
-    "醫學筆記",
-    "Medical Notebooks",
+    "Historical Medicinal Prescriptions",
+    "歷史病例",
+    "Historical Case Records",
+    "古籍旁註",
+    "Manuscript Annotations",
     "永祿投劑錄",
     "Eiroku tōsairoku",
-    "RB00001285",
-    "Medical manuscripts",
-    "醫學寫本",
-    "History of pharmacy",
-    "藥學史",
-    "Medical prescriptions",
-    "醫方",
-    "Japanese kana",
-    "日文假名",
-    "藥學",
-    "Pharmacy",
-    "處方",
-    "Prescriptions",
-    "日本醫學",
-    "Japanese medicine"
+    "RB00001285"
   ],
-  "url": "https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285",
-  "date-released": "2026-11-29",
-  "doi": "10.5281/zenodo.24633133",
-  "identifiers": [
+  "message": "請引用版本識別碼並附原圖位置。 Cite the version DOI and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24633132",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24633133",
+      "title": "《永祿投劑錄》影像轉錄初錄",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285",
+  "title": "永祿投劑錄(京都大學 RB00001285,寫本)轉錄 / Eiroku tōsairoku [Records of Historical Prescriptions]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812207",
+  "version": "0.2.0"
 }

@@ -1,27 +1,34 @@
 {
-  "title": "《永祿投劑錄》影像轉錄初錄",
+  "title": "永祿投劑錄(京都大學 RB00001285,寫本)轉錄 / Eiroku tōsairoku [Records of Historical Prescriptions]: Transcription",
   "upload_type": "dataset",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "creators": [
     {
       "name": "Chu, Chen-Yu",
       "orcid": "0009-0003-9738-6914"
     }
   ],
-  "description": "<p>本冊收錄按病證編排的投藥、方名及加減記錄。文字保留漢字、假名和夾註，可供考察日本歷史醫學的用藥書寫及方劑傳承。</p><p>A Japanese medical manuscript documenting prescriptions and modifications, with an image-linked transcription preserving historical textual layers.</p><p>京都大學富士川文庫藏寫本一冊，CiNii 或國會圖書館所見曲直瀨一溪相關著錄回指同一藏本；抄年未定。本版納入第 3、5–61 幅，共 58 幅，館方來源合計 63 幅。第 1–2、4、62–63 幅在本版範圍之外。</p><p>原答保留 1122 個文字單位、1932 筆疑讀與 32 筆缺口。本版排除館藏後加標記 0 個單位。 AI 初錄、人工未校。</p><p>京都大學依其公開政策，在確認原資料的著作權保護期屆滿後才提供數位影像。本版發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "description": "<p>《永祿投劑錄》為京都大學附屬圖書館富士川文庫藏寫本（RB00001285）。這冊日本醫籍寫本記錄歷史診療、病例與投方，並保留書帙、各頁小字與圈記的底本資料。可供研究日本醫案及方藥知識的抄錄與流傳。 AI 輔助覆核館方 63 幅，提供 1346 個可回圖定位的分層單元、閱讀及原貌 TXT、JSON、TEI P5 和原書標記索引。疑讀標明原位，未經專家審定。</p><p>Eiroku tōsairoku [Records of Historical Prescriptions] is held by the Fujikawa Collection of Kyoto University Library (RB00001285). This Japanese medical manuscript records historical cases and prescriptions. Its surviving enclosures and marginal notes support study of how clinical and medicinal knowledge circulated in manuscript form. This AI-assisted edition covers all 63 source images with 1346 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.</p>",
   "keywords": [
-    "永祿投劑錄",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
-    "方劑史",
-    "投藥記錄",
-    "曲直瀨醫學",
-    "history of Japanese medicine",
-    "historical prescriptions",
-    "medical manuscripts"
+    "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "歷史方藥",
+    "Historical Medicinal Prescriptions",
+    "歷史病例",
+    "Historical Case Records",
+    "古籍旁註",
+    "Manuscript Annotations",
+    "永祿投劑錄",
+    "Eiroku tōsairoku",
+    "RB00001285"
   ],
   "related_identifiers": [
     {
@@ -30,7 +37,12 @@
       "relation": "isDerivedFrom"
     },
     {
-      "identifier": "https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285/releases/tag/v0.1.0",
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001285/manifest.json",
+      "scheme": "url",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24812207",
       "scheme": "url",
       "relation": "isIdenticalTo"
     }
