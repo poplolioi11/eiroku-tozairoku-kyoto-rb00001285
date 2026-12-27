@@ -1,0 +1,17 @@
+{
+  "title": "永祿投劑錄",
+  "series": "10.5281/zenodo.24633132",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812207",
+  "source_zip_sha256": "19c8b27d8b556218afc4157c16dbbda837ffb9129e1a277fab9133ee21612b3c",
+  "source_document_sha256": "f2b077491ee7dd78ab0986001d8dd9f5c3f1581963790a3a88f9d19d4b2b7498",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 3,
+  "pending": 0,
+  "units": 1346,
+  "pages": 63,
+  "characters": 10226
+}
